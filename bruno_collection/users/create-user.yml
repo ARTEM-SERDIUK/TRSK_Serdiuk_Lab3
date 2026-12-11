@@ -1,0 +1,14 @@
+info:
+  name: Create User
+  type: http
+  seq: 1
+http:
+  method: POST
+  url: '{{base_url}}/user'
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Artem Serdiuk"
+      }
+  auth: inherit

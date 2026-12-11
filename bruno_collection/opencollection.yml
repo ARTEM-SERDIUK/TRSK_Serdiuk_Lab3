@@ -1,0 +1,9 @@
+opencollection: 1.0.0
+info:
+  name: TRSK_Serdiuk_Lab3
+bundled: false
+extensions:
+  bruno:
+    ignore:
+      - node_modules
+      - .git
